@@ -50,10 +50,14 @@ pip install -r requirements.txt
 ```
 
 ## How to Run
+### How to Run the Project
+
 1. Clone or download this repository.
-2. Install the required libraries.
-3. Open the Jupyter Notebook.
-4. Run the notebook cells sequentially.
+2. Install Python and the required libraries using `pip install -r requirements.txt`.
+3. Open the project folder in Visual Studio Code.
+4. Open the `Hair_Fall_Prediction1.ipynb` notebook in VS Code.
+5. Select the Python environment or kernel.
+6. Run the notebook cells sequentially.
 
 ## Evaluation Metrics
 The models are evaluated using:
